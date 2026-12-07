@@ -120,7 +120,24 @@
         "secondTableName": "PlayerSeason",
         "secondSchemaName": "public",
         "secondRelation": "*",
-        "checkPoints": []
+        "checkPoints": [
+          {
+            "x": 393.45102916548547,
+            "y": 234
+          },
+          {
+            "x": 393.45102916548547,
+            "y": 382.573156235791
+          },
+          {
+            "x": 790.952392578125,
+            "y": 382.573156235791
+          },
+          {
+            "x": 790.952392578125,
+            "y": 426
+          }
+        ]
       }
     ],
     "elementPositions": [],
