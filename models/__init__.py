@@ -1,0 +1,6 @@
+from flask_sqlalchemy import SQLAlchemy
+
+db = SQLAlchemy()
+
+from models.season import Season
+from models.user import User
