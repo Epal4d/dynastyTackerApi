@@ -1,7 +1,7 @@
 from models import db 
 
 class Player(db.Model):
-    __tablename__ = "Player"
+    __tablename__ = "player"
 
     id = db.Column (db.Integer, primary_key=True)
     team_id = db.Column (db.Integer, db.ForeignKey("team.id"), nullable=False)
